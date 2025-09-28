@@ -144,7 +144,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <header className="header">Perplexity-style Campaign Chat</header>
+      <header className="header">Perplexity Chat Campaign</header>
       <div className="layout">
         <aside className="left">
           <ConnectorPanel
