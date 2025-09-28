@@ -1,0 +1,104 @@
+:root {
+  font-family: Inter, system-ui, Arial;
+}
+.app {
+  padding: 12px;
+  height: calc(100vh - 40px);
+}
+.header {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.layout {
+  display: flex;
+  gap: 12px;
+  height: calc(100vh - 60px);
+}
+.left {
+  width: 300px;
+}
+.main {
+  flex: 1;
+}
+.card {
+  padding: 10px;
+  background: #f8f8f8;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.connector-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+.channel-label {
+  display: block;
+  margin: 4px 0;
+}
+.chat-card {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 60px);
+}
+.messages {
+  flex: 1;
+  overflow: auto;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+}
+.msg {
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 6px;
+  max-width: 80%;
+}
+.msg.user {
+  background: #dbeafe;
+  margin-left: auto;
+}
+.msg.assistant {
+  background: #eef2ff;
+  margin-right: auto;
+}
+.msg.system {
+  background: #f1f5f9;
+  color: #333;
+}
+.composer {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.composer input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+.composer button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+}
+.stream-preview {
+  margin-top: 10px;
+  padding: 8px;
+  background: #0f172a;
+  color: #e6eef8;
+  border-radius: 6px;
+  max-height: 25vh;
+  overflow: auto;
+  font-size: 12px;
+}
+.json-block {
+  white-space: pre-wrap;
+  font-family: monospace;
+  background: #fff;
+  padding: 8px;
+  border-radius: 6px;
+}
