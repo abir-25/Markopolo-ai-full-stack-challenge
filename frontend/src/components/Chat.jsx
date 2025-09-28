@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 export default function Chat({ messages = [], onAsk, streamedPayload }) {
   const [input, setInput] = useState("");

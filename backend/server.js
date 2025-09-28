@@ -59,7 +59,7 @@ app.post("/campaign/stream", (req, res) => {
     messages: {},
   };
 
-  const delays = [300, 600, 600, 600, 500]; // ms
+  const delays = [300, 600, 600, 600, 500];
 
   const decideAudience = () => {
     const aud = {

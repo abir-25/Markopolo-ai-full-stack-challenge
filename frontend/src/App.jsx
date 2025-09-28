@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import ConnectorPanel from "./components/ConnectorPanel";
 import ChannelSelector from "./components/ChannelSelector";
 import Chat from "./components/Chat";
@@ -41,7 +41,6 @@ export default function App() {
   };
 
   const handleAsk = async (query) => {
-    // push user message
     setMessages((prev) => [...prev, { role: "user", text: query }]);
     setStreamedPayload("");
 
